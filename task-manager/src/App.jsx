@@ -8,14 +8,14 @@ function App(){
   const [tasks, setTasks]= useState([]);
   
   const addTask=(taskText)=>{
-      setTask([...tasks,{
+      setTasks([...tasks,{
         id: Date.now(),
         text: taskText
       }])
   }
 
   const deleteTask=(id)=>{
-      setTask(tasks.filter(task=>task.id!==id));
+      setTasks(tasks.filter(task=>task.id!==id));
   }
 
   return(
